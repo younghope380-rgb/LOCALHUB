@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LocalHub — Websites, Web Apps & Brands for Local Businesses</title>
+  <meta name="description" content="LocalHub builds custom business websites, web apps and brand identities for South African entrepreneurs — with a transparent client portal to track every project." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js"></script>
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero hero-home">
+      <div class="container hero-grid">
+        <div class="page-enter">
+          <span class="eyebrow"><span class="live-dot"></span> Proudly South African digital studio</span>
+          <h1 data-testid="hero-headline">Digital engines for <br /><span class="gradient-text">local</span> <span class="rotator" data-rotate="entrepreneurs|spaza shops|salons|bakeries|start-ups"><span class="word gradient-text">entrepreneurs</span></span></h1>
+          <p class="hero-lead">LocalHub designs and builds websites, web apps and brand identities for small businesses — then lets you track every quote, build stage and delivery from your own client portal.</p>
+          <div class="hero-ctas">
+            <a href="register.html" class="btn btn-primary" data-testid="hero-register-button">Get Started Free <span data-icon="arrow"></span></a>
+            <a href="login.html" class="btn btn-outline" data-testid="hero-login-button"><span data-icon="login"></span> Client Login</a>
+          </div>
+          <div class="hero-trust">
+            <span data-icon="shield">CIPC Registered</span>
+            <span data-icon="whatsapp">WhatsApp-first support</span>
+            <span data-icon="zap">Quotes in ZAR</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" data-delay="2">
+          <div class="mock">
+            <div class="mock-top"><i></i><i></i><i></i></div>
+            <div class="mock-row"><div><b>PRJ-1001 · Bakery store</b><span class="muted">Custom Business Website</span></div><span class="status status-Completed">Completed</span></div>
+            <div class="mock-row"><div><b>PRJ-1002 · Salon bookings</b><span class="muted">Web App / Portal</span></div><span class="status status-In-Progress">In Progress</span></div>
+            <div class="mock-row"><div><b>PRJ-1003 · Taxi rank logo</b><span class="muted">Brand Identity</span></div><span class="status status-Review">Review</span></div>
+            <div class="muted" style="font-size:12px;margin-top:6px">Live build telemetry</div>
+            <div class="mock-bar"><span></span></div>
+          </div>
+          <div class="float-chip c1"><span data-icon="checkCircle"></span> Quote approved · R 8,500</div>
+          <div class="float-chip c2"><span data-icon="whatsapp"></span> New update on WhatsApp</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Spaza shops</span><span>Hair salons</span><span>Home bakeries</span><span>Car washes</span><span>Tutors</span><span>Caterers</span><span>Tshisa nyamas</span><span>Fashion designers</span><span>Plumbers</span><span>Churches & NPOs</span>
+        <span>Spaza shops</span><span>Hair salons</span><span>Home bakeries</span><span>Car washes</span><span>Tutors</span><span>Caterers</span><span>Tshisa nyamas</span><span>Fashion designers</span><span>Plumbers</span><span>Churches & NPOs</span>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="stats-row reveal">
+          <div class="stat"><div class="stat-label">Local businesses served</div><div class="stat-value c-primary"><span data-count="48">0</span>+</div></div>
+          <div class="stat"><div class="stat-label">Average website delivery</div><div class="stat-value c-accent"><span data-count="14">0</span> days</div></div>
+          <div class="stat"><div class="stat-label">Client portal visibility</div><div class="stat-value"><span data-count="100">0</span>%</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow">What we build</span>
+          <h2 class="section-title">Services built for growing local brands</h2>
+          <p class="section-lead">From your first online presence to custom systems that run your operations — every package is quoted in Rand and tracked in your portal.</p>
+        </div>
+        <div class="grid-3" style="margin-top:36px">
+          <article class="card card-hover reveal" data-delay="1" data-testid="service-card-websites">
+            <div class="icon-tile"><span data-icon="globe"></span></div>
+            <h3>Custom Business Websites</h3>
+            <p class="muted">Fast, mobile-first websites that make your business look established and easy to contact.</p>
+            <ul class="feature-list">
+              <li><span data-icon="check"></span>Mobile-optimised design & hosting setup</li>
+              <li><span data-icon="check"></span>WhatsApp click-to-chat & Google Maps</li>
+              <li><span data-icon="check"></span>Basic SEO so locals can find you</li>
+            </ul>
+            <div class="price-tag">From <b>R 3,500</b></div>
+          </article>
+          <article class="card card-hover reveal" data-delay="2" data-testid="service-card-webapps">
+            <div class="icon-tile accent"><span data-icon="app"></span></div>
+            <h3>Web Applications & Portals</h3>
+            <p class="muted">Booking systems, ordering catalogues, client portals and dashboards built around how you work.</p>
+            <ul class="feature-list">
+              <li><span data-icon="check"></span>Online bookings, orders & payments</li>
+              <li><span data-icon="check"></span>Admin dashboards & customer logins</li>
+              <li><span data-icon="check"></span>Full-stack engineering, built to scale</li>
+            </ul>
+            <div class="price-tag">From <b>R 12,000</b></div>
+          </article>
+          <article class="card card-hover reveal" data-delay="3" data-testid="service-card-branding">
+            <div class="icon-tile violet"><span data-icon="pen"></span></div>
+            <h3>Brand Identity & Logos</h3>
+            <p class="muted">Logos, colour palettes and social media kits that make your brand memorable on every street corner.</p>
+            <ul class="feature-list">
+              <li><span data-icon="check"></span>Logo concepts & revisions</li>
+              <li><span data-icon="check"></span>Colours, fonts & brand guide</li>
+              <li><span data-icon="check"></span>Social media & signage assets</li>
+            </ul>
+            <div class="price-tag">From <b>R 1,500</b></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow">How it works</span>
+          <h2 class="section-title">From idea to launch — fully tracked</h2>
+        </div>
+        <div class="steps" style="margin-top:30px">
+          <div class="step reveal" data-delay="1"><div class="step-dot"><span data-icon="users"></span></div><h4>Create your account</h4><p>Register in under a minute with your business details and photo.</p></div>
+          <div class="step reveal" data-delay="2"><div class="step-dot"><span data-icon="file"></span></div><h4>Submit your brief</h4><p>Pick a package and ZAR budget, describe what you need.</p></div>
+          <div class="step reveal" data-delay="3"><div class="step-dot"><span data-icon="zap"></span></div><h4>Get your quote</h4><p>We review and post an official quote straight to your portal.</p></div>
+          <div class="step reveal" data-delay="4"><div class="step-dot"><span data-icon="rocket"></span></div><h4>Track & launch</h4><p>Watch it move from In Progress to Review to Completed.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Callout -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="callout reveal" data-testid="portal-callout">
+          <div class="scan"></div>
+          <div>
+            <h2>Track every project in your client portal</h2>
+            <p>No more scattered messages. See your quotes, build stages and delivery status in one place — and chat with our AI assistant any time.</p>
+          </div>
+          <div class="hero-ctas">
+            <a href="register.html" class="btn btn-primary" data-testid="callout-register-button">Open My Portal <span data-icon="arrow"></span></a>
+            <a href="login.html" class="btn btn-outline" data-testid="callout-login-button">I have an account</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+  <script>renderLayout("home");</script>
+</body>
+</html>

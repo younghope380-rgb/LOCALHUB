@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In — LocalHub</title>
+  <meta name="description" content="Sign in to your LocalHub client portal or admin panel." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js"></script>
+  <script>
+    // Already signed in? Go straight to the right dashboard.
+    (function () { var s = getSession(); if (s) location.replace(dashboardFor(s.role)); })();
+  </script>
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main>
+    <div class="auth-wrap">
+      <aside class="auth-side">
+        <div class="page-enter">
+          <span class="eyebrow"><span class="live-dot"></span> Client portal & admin panel</span>
+          <h1>Welcome back to <span class="gradient-text">LocalHub</span>.</h1>
+          <p class="muted" style="max-width:460px;font-size:16px">One sign-in for everyone — we'll route you to your client portal or the admin control panel automatically.</p>
+          <div class="auth-points"><span>✦ Secure account access</span><span>✦ Project updates in one place</span><span>✦ Direct WhatsApp support</span></div>
+          <div class="mock" style="max-width:420px;margin-top:26px">
+            <div class="mock-row"><div><b>Quote received</b><span class="muted">PRJ-1001 · R 8,500</span></div><span class="status status-Completed">Completed</span></div>
+            <div class="mock-bar"><span></span></div>
+          </div>
+        </div>
+      </aside>
+
+      <section class="auth-main">
+        <div class="auth-card card reveal">
+          <h2>Sign in</h2>
+          <p class="muted">New to LocalHub? <a href="register.html" data-testid="login-register-link">Create an account</a></p>
+          <div id="loginAlert" class="alert" role="alert" data-testid="login-alert"></div>
+          <form id="loginForm" novalidate data-testid="login-form">
+            <div class="form-group">
+              <label class="form-label" for="loginEmail">Email address or admin username</label>
+              <input class="form-control" id="loginEmail" type="text" placeholder="you@business.co.za or adminml" autocomplete="username" data-testid="login-email-input" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="loginPassword">Password</label>
+              <div class="password-field"><input class="form-control" id="loginPassword" type="password" placeholder="Your password" autocomplete="current-password" data-testid="login-password-input" /><button type="button" class="password-toggle" id="togglePassword" aria-label="Show password" aria-pressed="false">Show</button></div>
+            </div>
+            <label class="remember-row"><input type="checkbox" id="rememberEmail" /> Remember my email on this device</label>
+            <button type="submit" class="btn btn-primary btn-block" data-testid="login-submit-button"><span data-icon="login"></span>Sign In</button>
+          </form>
+          <p class="auth-help">Having trouble signing in? <a href="https://wa.me/27699987660?text=Hi%20LocalHub%2C%20I%20need%20help%20accessing%20my%20account." target="_blank" rel="noopener">Contact LocalHub support</a>.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="footer-mount"></div>
+  <script>renderLayout("login"); initLogin();</script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Client Portal — LocalHub</title>
+  <meta name="description" content="Track your LocalHub projects, quotes and build status." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js"></script>
+  <script>requireAuth("client");</script>
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main class="dash">
+    <div class="container">
+      <header class="dash-head page-enter" data-testid="client-welcome-header">
+        <div class="dash-id">
+          <span class="avatar-ring" id="clientAvatar"></span>
+          <div>
+            <p style="margin:0" class="muted">Welcome back, <span id="clientName" data-testid="client-name"></span></p>
+            <h1 id="clientBusiness" data-testid="client-business-name"></h1>
+            <button type="button" class="btn btn-ghost btn-sm" id="changePhotoBtn" style="margin-top:8px" data-testid="client-change-photo-button"><span data-icon="camera"></span>Change photo</button>
+            <input type="file" id="changePhotoInput" accept="image/*" hidden data-testid="client-change-photo-input" />
+          </div>
+        </div>
+        <a class="btn btn-wa" id="waSupportBtn" target="_blank" rel="noopener" data-testid="client-whatsapp-support-button"><span data-icon="whatsapp"></span>WhatsApp Support</a>
+      </header>
+
+      <div class="stats-row reveal">
+        <div class="stat"><div class="stat-label"><span class="live-dot"></span>Total Requests</div><div class="stat-value" id="statTotal" data-testid="client-stat-total">0</div></div>
+        <div class="stat"><div class="stat-label">Active Builds</div><div class="stat-value c-accent" id="statActive" data-testid="client-stat-active">0</div></div>
+        <div class="stat"><div class="stat-label">Completed</div><div class="stat-value c-primary" id="statDone" data-testid="client-stat-completed">0</div></div>
+      </div>
+
+      <div class="dash-grid">
+        <section class="card reveal" data-delay="1">
+          <div class="card-head"><h2>Submit a New Project</h2></div>
+          <div id="projectAlert" class="alert" role="alert" data-testid="project-alert"></div>
+          <form id="projectForm" novalidate data-testid="project-form">
+            <div class="form-group">
+              <label class="form-label" for="serviceType">Service package</label>
+              <select class="form-control" id="serviceType" data-testid="project-service-select"></select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="budget">Estimated budget (ZAR)</label>
+              <select class="form-control" id="budget" data-testid="project-budget-select"></select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="details">Project description</label>
+              <textarea class="form-control" id="details" placeholder="Tell us about your business, what you need built, key features and any deadlines…" data-testid="project-details-textarea"></textarea>
+              <div class="form-hint">Stuck? Ask Hubby, our AI assistant (bottom-right), to help write your brief.</div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block" data-testid="project-submit-button"><span data-icon="rocket"></span>Submit Project</button>
+          </form>
+        </section>
+
+        <div style="display:grid;gap:22px">
+          <section class="card reveal" data-delay="2" id="trackerCard" data-testid="project-tracker">
+            <div class="card-head"><h2>Latest build tracker</h2><span class="muted" id="trackerTitle" style="font-size:13px"></span></div>
+            <div class="tracker" id="tracker"></div>
+          </section>
+
+          <section class="card reveal" data-delay="3">
+            <div class="card-head"><h2>My Projects</h2><div class="project-tools"><span class="muted" style="font-size:13px;display:flex;align-items:center;gap:8px"><span class="live-dot"></span>Live</span><button type="button" class="btn btn-ghost btn-sm" id="exportProjectsBtn">Export CSV</button></div></div>
+            <div class="project-filters"><input class="form-control" id="projectSearch" type="search" placeholder="Search project ID, service or status…" aria-label="Search projects" /><select class="form-control" id="projectStatusFilter" aria-label="Filter projects by status"><option value="all">All statuses</option><option>Pending</option><option>In Progress</option><option>Review</option><option>Completed</option></select></div>
+            <div class="table-wrap">
+              <table class="table" data-testid="client-projects-table">
+                <thead><tr><th>Project ID</th><th>Date</th><th>Service</th><th class="num">Quote</th><th>Status</th></tr></thead>
+                <tbody id="clientProjectsBody"></tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="footer-mount"></div>
+  <script>if (requireAuth("client")) { renderLayout("client"); initClientDashboard(); }</script>
+</body>
+</html>

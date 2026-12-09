@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Your Account — LocalHub</title>
+  <meta name="description" content="Register for the LocalHub client portal and submit your first project brief." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js"></script>
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main>
+    <div class="auth-wrap">
+      <aside class="auth-side">
+        <div class="page-enter">
+          <span class="eyebrow"><span class="live-dot"></span> Free client portal</span>
+          <h1>Launch your <span class="gradient-text">LocalHub portal</span> in under a minute.</h1>
+          <p class="muted" style="max-width:460px;font-size:16px">Submit briefs, receive official quotes in Rand, and track every build stage — all from your phone.</p>
+          <ul class="feature-list" style="margin-top:20px">
+            <li><span data-icon="check"></span>Structured project briefs, no scattered messages</li>
+            <li><span data-icon="check"></span>Live status: Pending → In Progress → Review → Completed</li>
+            <li><span data-icon="check"></span>AI assistant & WhatsApp support built in</li>
+          </ul>
+        </div>
+      </aside>
+
+      <section class="auth-main">
+        <div class="auth-card card reveal">
+          <h2>Create your account</h2>
+          <p class="muted">Already registered? <a href="login.html" data-testid="register-login-link">Sign in</a></p>
+          <div id="registerAlert" class="alert" role="alert" data-testid="register-alert"></div>
+
+          <form id="registerForm" novalidate data-testid="register-form">
+            <div class="form-group">
+              <label class="form-label">Profile photo</label>
+              <div class="avatar-picker">
+                <span class="avatar-ring"><span class="avatar avatar-xl" id="avatarPreview" data-testid="register-avatar-preview"></span></span>
+                <div>
+                  <div class="actions">
+                    <button type="button" class="btn btn-ghost btn-sm" id="takePhotoBtn" data-testid="register-take-photo-button"><span data-icon="camera"></span>Take photo</button>
+                    <button type="button" class="btn btn-ghost btn-sm" id="uploadPhotoBtn" data-testid="register-upload-photo-button"><span data-icon="upload"></span>Upload</button>
+                    <button type="button" class="btn btn-outline btn-sm" id="removePhotoBtn" style="display:none" data-testid="register-remove-photo-button">Remove</button>
+                  </div>
+                  <div class="form-hint">Shown on your dashboard and to the LocalHub team.</div>
+                </div>
+              </div>
+              <input type="file" id="photoInput" accept="image/*" hidden data-testid="register-photo-input" />
+              <div class="camera-box" id="cameraBox">
+                <video id="cameraVideo" playsinline muted></video>
+                <div class="cam-actions">
+                  <button type="button" class="btn btn-primary btn-sm" id="snapBtn" data-testid="register-snap-button"><span data-icon="camera"></span>Capture</button>
+                  <button type="button" class="btn btn-outline btn-sm" id="cancelCamBtn">Cancel</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="regName">Full name</label>
+                <input class="form-control" id="regName" placeholder="Thandi Nkosi" autocomplete="name" data-testid="register-name-input" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="regBusiness">Business / brand name</label>
+                <input class="form-control" id="regBusiness" placeholder="Thandi's Hair Studio" data-testid="register-business-input" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="regEmail">Email address</label>
+              <input class="form-control" id="regEmail" type="email" placeholder="you@business.co.za" autocomplete="email" data-testid="register-email-input" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="regWhatsapp">WhatsApp number</label>
+              <input class="form-control" id="regWhatsapp" type="tel" placeholder="069 998 7660" autocomplete="tel" data-testid="register-whatsapp-input" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="regPassword">Password</label>
+              <input class="form-control" id="regPassword" type="password" placeholder="Minimum 6 characters" autocomplete="new-password" data-testid="register-password-input" />
+            </div>
+            <button type="submit" class="btn btn-primary btn-block" data-testid="register-submit-button">Register & Launch Portal <span data-icon="rocket"></span></button>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="footer-mount"></div>
+  <script>renderLayout("register"); initRegister();</script>
+</body>
+</html>

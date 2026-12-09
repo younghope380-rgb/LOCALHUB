@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About LocalHub — Our Mission & Story</title>
+  <meta name="description" content="LocalHub was founded by Msizi Lourence Zondo (CIPC K202482351) to give South African entrepreneurs transparent, mobile-first digital services." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js"></script>
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main>
+    <section class="hero hero-about" style="padding-bottom:40px">
+      <div class="container page-enter">
+        <span class="eyebrow">About LocalHub</span>
+        <h1 style="max-width:820px" data-testid="about-headline">Built in South Africa, <span class="gradient-text">for the businesses that build our communities.</span></h1>
+        <p class="hero-lead">Our mission is simple: give every local entrepreneur access to the same quality of digital tools big brands enjoy — at honest Rand prices, with total transparency on every step.</p>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="founder reveal" data-testid="founder-card">
+          <div class="founder-mono" id="founderPortrait" aria-label="Founder portrait">MZ</div>
+          <div>
+            <span class="eyebrow" style="margin-bottom:10px">Founder</span>
+            <h2 style="font-size:28px;font-weight:800" data-testid="about-founder-name" id="aboutFounderName">Msizi Lourence Zondo</h2>
+            <p class="muted" style="max-width:640px" id="aboutFounderBio">LocalHub was founded by Msizi Lourence Zondo, a full-stack developer who saw how many talented local business owners were being left behind online — overcharged, under-informed, and chasing updates over scattered messages. LocalHub fixes that with clear quotes, real engineering and a portal that keeps clients in the loop.</p>
+            <div class="fact-row">
+              <span class="fact" data-testid="about-cipc"><span data-icon="badge"></span>CIPC Reg. No: K202482351</span>
+              <span class="fact"><span data-icon="map"></span>South Africa</span>
+              <span class="fact"><span data-icon="whatsapp"></span>069 998 7660</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow">Why LocalHub</span>
+          <h2 class="section-title">What makes us different</h2>
+        </div>
+        <div class="grid-3" style="margin-top:30px">
+          <article class="card card-hover reveal" data-delay="1">
+            <div class="icon-tile"><span data-icon="eye"></span></div>
+            <h3>Transparent portal tracking</h3>
+            <p class="muted">Every brief, quote and status change lives in your client portal. You always know exactly where your project stands — Pending, In Progress, Review or Completed.</p>
+          </article>
+          <article class="card card-hover reveal" data-delay="2">
+            <div class="icon-tile accent"><span data-icon="code"></span></div>
+            <h3>Full-stack engineering</h3>
+            <p class="muted">We don't just make pretty pages. From databases and dashboards to ordering systems and integrations, we engineer complete solutions that grow with you.</p>
+          </article>
+          <article class="card card-hover reveal" data-delay="3">
+            <div class="icon-tile violet"><span data-icon="phone"></span></div>
+            <h3>Mobile & WhatsApp-first</h3>
+            <p class="muted">Your customers live on their phones — and so do you. Everything we build is mobile-first, with WhatsApp links that start conversations with context already filled in.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container grid-2" style="align-items:start">
+        <div class="reveal">
+          <span class="eyebrow">Our story</span>
+          <h2 class="section-title">From brochure sites to real workflow</h2>
+          <p class="muted">LocalHub started by building simple brochure websites for neighbourhood businesses. Quickly we learned that owners didn't just need a page — they needed a process. So we built a portal where clients register, submit structured briefs, receive official quotes and follow their builds without endless back-and-forth.</p>
+        </div>
+        <div class="timeline reveal" data-delay="2">
+          <div class="timeline-item"><h4>Listen</h4><p>We start with your business, your customers and your budget in ZAR.</p></div>
+          <div class="timeline-item"><h4>Quote honestly</h4><p>An official quote appears in your portal — no hidden extras.</p></div>
+          <div class="timeline-item"><h4>Build in the open</h4><p>Watch status move live from In Progress to Review.</p></div>
+          <div class="timeline-item" style="padding-bottom:0"><h4>Launch & support</h4><p>We hand over, train you, and stay one WhatsApp away.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="callout reveal">
+          <div class="scan"></div>
+          <div>
+            <h2>Ready to grow your business online?</h2>
+            <p>Create a free LocalHub account, submit your first brief, and get a transparent quote in Rand.</p>
+          </div>
+          <a href="register.html" class="btn btn-primary" data-testid="about-cta-register">Create an Account <span data-icon="arrow"></span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+  <script>renderLayout("about"); initAboutPage();</script>
+</body>
+</html>
